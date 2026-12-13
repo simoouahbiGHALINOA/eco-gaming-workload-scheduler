@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 📅 ⏱️ 🧰 🧋 🦀 Gaming Workload Scheduler
+## 🌿 Gaming Workload Scheduler
 
-**About:** Deterministic multiplayer matchmaking scheduler for game modes, skill bands, prerequisite workloads, server capacity, and time-window availability.
+**About 🧭:** Deterministic multiplayer matchmaking scheduler for game modes, skill bands, 📅 prerequisite workloads, server capacity, and time-window availability. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-gaming-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-gaming-workload-scheduler/)
+⏱️ **Website:** [https://simoouahbighalinoa.github.io/eco-gaming-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-gaming-workload-scheduler/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧋
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦀 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
